@@ -17,6 +17,18 @@
 @media(max-width:800px){header,main,footer{padding-left:22px;padding-right:22px}header{align-items:flex-start;flex-direction:column;gap:12px}nav{gap:15px}.hero{grid-template-columns:1fr;gap:30px;padding:38px 0}.topics{grid-template-columns:1fr;gap:24px}.two{grid-template-columns:1fr;gap:24px}.pub{grid-template-columns:1fr;gap:4px}.section{padding:34px 0}h2{font-size:32px}.plot{max-width:580px}.plot canvas{max-height:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+ <script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    }
+  };
+</script>
+
+<script defer
+  src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+</script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -44,7 +56,7 @@
 <h2>Research</h2>
 <div class="topics">
 <article class="topic"><h3>Optimal synthesis</h3><p>Motivated by problems of constrained motion in classical mechanics, I study when locally length-minimizing trajectories, called geodesics, cease to be globally minimizing. The time at which this occurs is called the cut time, and the geometry of the corresponding endpoints, known as the cut locus, encodes fundamental information about the underlying space. Despite considerable progress in sub-Riemannian geometry, the problem of classifying globally minimizing trajectories (optimal synthesis) remains open in many fundamental model spaces, providing a rich source of problems at the intersection of geometry, analysis, and optimal control.</p><a href="#optimal">Related papers ↓</a></article>
-<article class="topic"><h3>Metric measure geometry</h3><p>The appropriate notion of Ricci curvature on non-Riemannian metric measure spaces remains an active subject of investigation. One influential generalization is the measure contraction property \(\mathrm{MCP}(K,N)\) of Ohta and Sturm, a comparison principle that bounds the distortion of volume under geodesic contraction against that of a model geometry with curvature parameter \(K\) and dimension parameter \(N\).A long-term goal of my research is to characterize when fundamental models of sub-Riemannian geometry admit such curvature bounds and, when they do, to determine the optimal parameters \(K\) and \(N\). Recent progress in this direction includes the α-Grushin plane, higher-dimensional Grushin spaces, and sub-Riemannian structures on Lie groups such as \(\mathrm{SU}(2)\).</p><a href="#mcp">Related paper ↓</a></article>
+<article class="topic"><h3>Metric measure geometry</h3><p>The appropriate notion of Ricci curvature on non-Riemannian metric measure spaces remains an active subject of investigation. One influential generalization is the measure contraction property $\mathrm{MCP}(K,N)$ of Ohta and Sturm, a comparison principle that bounds the distortion of volume under geodesic contraction against that of a model geometry with curvature parameter $K$ and dimension parameter $N$.A long-term program in the field is to characterize when fundamental models of sub-Riemannian geometry admit such curvature bounds and, when they do, to determine the optimal parameters $K$ and $N$. Recent progress in this direction includes the $\alpha$-Grushin plane, higher-dimensional Grushin spaces, and sub-Riemannian structures on Lie groups such as $\mathrm{SU}(2)$.</p><a href="#mcp">Related paper ↓</a></article>
 <article class="topic"><h3>Probabilistic potential theory</h3><p>I study connections between the geometry of domains, harmonic measure, and the boundary behavior of Brownian motion, with a particular interest in singular boundary points and conditioned stochastic processes.</p><a href="#harmonic">Related paper ↓</a></article>
 </div>
 </section>
